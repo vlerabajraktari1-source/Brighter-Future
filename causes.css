@@ -38,3 +38,13 @@ nav a[aria-current="page"] {
     color: #164E43;
     margin-bottom: 10px;
 }
+/* Stack the cards on small screens */
+@media screen and (max-width: 768px) {
+    .cause-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .causes-intro h1 {
+        font-size: 34px;
+    }
+}
