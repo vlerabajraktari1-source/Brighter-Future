@@ -18,3 +18,23 @@ nav a[aria-current="page"] {
     color: #164E43;
     text-decoration: underline;
 }
+/* Show the three cards side by side */
+.cause-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto 30px;
+}
+
+.cause-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border-top: 4px solid #269A77;
+}
+
+.cause-card h3 {
+    color: #164E43;
+    margin-bottom: 10px;
+}
