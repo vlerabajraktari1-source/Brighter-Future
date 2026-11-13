@@ -1,0 +1,20 @@
+/* Green introduction at the top */
+.causes-page {
+    background-image: none;
+}
+
+.causes-intro {
+    background-color: #164E43;
+    color: white;
+}
+
+.causes-intro h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+/* Mark the current page in the menu */
+nav a[aria-current="page"] {
+    color: #164E43;
+    text-decoration: underline;
+}
