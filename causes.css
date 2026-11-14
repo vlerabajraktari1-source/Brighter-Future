@@ -48,11 +48,14 @@ nav a[aria-current="page"] {
         font-size: 34px;
     }
 }
+/* Fade the bottom of each photo into the white card */
 .cause-card img {
     display: block;
-    width: 140px;
+    width: 180px;
     max-width: 100%;
-    height: 85px;
-    object-fit: contain;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 6px;
     margin: 0 auto 12px;
+    mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
 }
