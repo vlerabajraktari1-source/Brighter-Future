@@ -1,4 +1,4 @@
-/* Green introduction at the top */
+
 .causes-page {
     background-image: none;
 }
@@ -13,12 +13,10 @@
     margin-bottom: 10px;
 }
 
-/* Mark the current page in the menu */
 nav a[aria-current="page"] {
     color: #164E43;
     text-decoration: underline;
 }
-/* Show the three cards side by side */
 .cause-cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -48,7 +46,6 @@ nav a[aria-current="page"] {
         font-size: 34px;
     }
 }
-/* Fade the bottom of each photo into the white card */
 .cause-card img {
     display: block;
     width: 180px;
