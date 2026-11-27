@@ -10,7 +10,7 @@ body{
     color: #26352c;
 }
 
-.header{
+header{
     display: flex;
     justify-content: space-between;
     align-items:center;
@@ -18,7 +18,7 @@ body{
     background-color: white;
     box-shadow: 0 2px 10px rgba(0,0, 0, 0.08);
 }
-.header h2{
+header h2{
     color: #477553;
     font-size: 24px;
 
@@ -30,52 +30,36 @@ header nav a{
     font-size: 16px;
     transition: 0.3s;
 }
-.header nav a:hover{
+header nav a:hover{
     color: #79a99e;
 }
-.about h1{
+.about-hero h1{
     font-size: 42px;
     color: #477553;
     margin-bottom: 20px;
 }
-.about p{
+.about-hero p{
     max-width: 750px;
     margin: 0 auto;
     font-size: 18px;
     line-height: 1.8;
     color: #59665c;
 }
-.mission {
+.mission-vision {
     background-color: #e8f0e5;
     padding: 60px 10%;
     text-align: center;
 }
-.mission h2{
+.mission-vision h2{
     font-size: 30px;
     color:#477553;
     margin-bottom: 20px;
 }
-.mission p{
+.mission-vision p{
     max-width: 750px;
     margin: 0 auto;
     line-height: 1.8;
     font-size: 17px;
-}
-.vision{
-    padding: 60px 10%;
-    text-align: center;
-}
-.vision h2{
-    color: #477553;
-    font-size: 30px;
-    margin-bottom: 20px;
-}
-.vision p{
-    max-width: 750px;
-    margin: 0 auto;
-    line-height: 1.8;
-    font-size: 17px;
-    color:#59665c;
 }
 
 button{
@@ -109,12 +93,11 @@ footer{
         margin: 0 8px;
         font-size: 14px;
     }
-    .about h1{
+    .about-hero h1{
         font-size: 32px;
     }
-    .about p,
-    .mission p,
-    .vision p{
+    .about-hero p,
+    .mission-vision p{
         font-size: 16px;
     }
 }
