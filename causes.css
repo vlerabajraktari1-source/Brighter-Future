@@ -46,7 +46,7 @@ nav a[aria-current="page"] {
     .causes-intro h1 {
         font-size: 34px;
     }
-}
+
 .cause-card img {
     display: block;
     width: 180px;
@@ -65,5 +65,14 @@ nav a[aria-current="page"] {
     object-fit: cover;
 }
 .slider {
-    text-align
+    text-align: center;
+    margin: 30px 0;
+}
+.slider-buttons button {
+    background-color: #164E43;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    font-size: 16px;
 }
