@@ -18,14 +18,15 @@ nav a[aria-current="page"] {
     text-decoration: underline;
 }
 .cause-cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    justify-content: center;
     gap: 20px;
     max-width: 1000px;
     margin: 0 auto 30px;
 }
 
 .cause-card {
+    flex: 1;
     background-color: white;
     padding: 25px;
     border-radius: 8px;
