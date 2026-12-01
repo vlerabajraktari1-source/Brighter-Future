@@ -26,10 +26,10 @@
         <section class="causes-intro">
             <h1>Our Causes</h1>
             <p>We help children learn, stay healthy and grow up safely.</p>
-        </section>
-                <section>
-            <h2>How We Help</h2>
-<div class="cause-cards">
+            </section>
+
+        <section class="causes-content" aria-label="How We Help">
+    <div class="cause-cards">
     <div class="cause-card">
         <img src="education.jpg" alt="Children receiving school supplies">
         <h3>Education</h3>
@@ -57,13 +57,19 @@
         <section class="slider">
     <h2>Our Work</h2>
 
-    <img id="sliderImage" src="education.jpg" alt="Our Work">
+    <div class="work-card">
+        <img id="sliderImage" src="School.jpg" alt="Children in a classroom">
 
-    <div class="slider-buttons">
-       <button onclick="prevImage()">Previous</button>
-<button onclick="nextImage()">Next</button>
+        <div class="work-info">
+            <h3>School Supplies</h3>
+            <p>Notebooks and pencils help children get ready to learn.</p>
+
+            <div class="slider-buttons">
+                <button type="button" onclick="prevImage()">Previous</button>
+                <button class="next-button" type="button" onclick="nextImage()">Next</button>
+            </div>
+        </div>
     </div>
-
 </section>
 
         </main>

@@ -1,4 +1,4 @@
-let images = ["education.jpg", "healthcare.jpg", "protection.jpg"];
+let images = ["School.jpg", "Spital.jpg", "Pro.jpg"];
 
 let i = 0;
 
