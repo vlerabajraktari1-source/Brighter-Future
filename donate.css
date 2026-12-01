@@ -1,7 +1,7 @@
 .donate-intro {
     text-align: center;
     padding: 40px;
-    background-color: #123c29;
+    background-color: #164e43;
     color: white;
 }
 
@@ -38,4 +38,17 @@
     margin-bottom: 16px;
     border: 1px solid #b8c8bd;
     border-radius: 6px;
+}
+.donate-amounts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 10px 0 18px;
+}
+.donate-amounts label {
+    background-color: #fffaf0;
+    border: 1px solid #123c29;
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
 }
