@@ -60,3 +60,14 @@
     border: 1px solid #b8c8bd;
     border-radius: 6px;
 }
+.donate-form input[type="submit"] {
+    width: 100%;
+    background-color: #ffd54f;
+    color: #123c29;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    margin-top: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
