@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate | Brighter Future</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="donate.css">
+</head>
+<body>
+        <header>
+        <div class="logo">Brighter Future</div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="causes.html">Our Causes</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+        <main class="donate-page">
+        <section class="donate-intro">
+            <h1>Donate</h1>
+            <p>Your support can change a child's life.</p>
+        </section>
+                <section class="donate-form">
+         <h2>Make a Donation</h2>
+
+            <form>
+                <label for="lastname">Last Name:</label>
+                <input type="text" id="lastname" name="lastname">
+
+                <label for="firstname">First Name:</label>
+                <input type="text" id="firstname" name="firstname">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+
+                <input type="text" id="firstname" name="firstname" required>
+                <input type="text" id="lastname" name="lastname" required>
+                <input type="email" id="email" name="email" required>
+
+                <p>Donation Amount:</p>
+
+                <div class="donate-amounts">
+                     <label><input type="radio" name="amount" value="10"> 10 €</label>
+                     <label><input type="radio" name="amount" value="20"> 20 €</label>
+                      <label><input type="radio" name="amount" value="50"> 50 €</label>
+                      <label><input type="radio" name="amount" value="100"> 100 €</label>
+                    </div>
+
+               <label for="purpose">Donation Purpose:</label>
+                <select id="purpose" name="purpose">
+                    <option value="education">Education</option>
+                    <option value="healthcare">Healthcare</option>
+                    <option value="protection">Child Protection</option>
+                </select>
+                  <label>
+            <input type="checkbox" name="newsletter" value="yes">
+            I want to receive updates about future projects.
+                </label>
+
+                <input type="submit" value="Donate Now">
+            </form>
+        </section>
+    </main>
+        
+    <footer>
+        <p>&copy; 2026 Give Every Child a Brighter Future. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
