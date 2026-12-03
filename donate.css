@@ -13,7 +13,8 @@
     background-color: #fffaf0;
 }
 
-.donate-layout .donate-story,
+.donate-layout .donate-form,
+.donate-layout .donate-story {
     flex: 1;
     min-width: 0;
     padding: 0;
@@ -24,7 +25,7 @@
 }
 
 .donate-story h2 {
-    font-family: Georgia, serif;
+    font-family: Arial, sans-serif;
     color: #123c29;
 }
 
