@@ -12,3 +12,23 @@
 .contact-intro p {
     font-size: 18px;
 }
+
+.contact-form {
+    width: 60%;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.contact-form h2 {
+    color: #123c29;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
