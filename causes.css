@@ -150,4 +150,18 @@ nav a[aria-current="page"] {
         width: 100%;
         height: 220px;
     }
-} leo
+} 
+
+.cause-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cause-card p {
+    flex: 1;
+}
+
+.cause-card .btn {
+    margin: 15px;
+}
