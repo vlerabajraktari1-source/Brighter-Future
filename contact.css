@@ -46,3 +46,18 @@
     border-radius: 5px;
     font-size: 16px;
 }
+
+.contact-form input[type="submit"] {
+    background-color: #123c29;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.contact-form input[type="submit"]:hover {
+    background-color: #269A77;
+}
