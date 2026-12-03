@@ -1,0 +1,14 @@
+.register-intro {
+    background-color: #123c29;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.register-intro h1 {
+    font-size: 36px;
+}
+
+.register-intro p {
+    font-size: 18px;
+}
