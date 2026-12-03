@@ -30,7 +30,7 @@
    <section class="register-form">
     <h2>Create an Account</h2>
 
-    <form>
+    <form onsubmit="registerSuccess(); return false;">
         <label for="firstname">First Name:</label>
         <input type="text" id="firstname" name="firstname" required>
 
@@ -49,6 +49,7 @@
 
         <input type="submit" value="Register">
     </form>
+    <p>Already have an account? <a href="login.html">Login</a></p>
 </section>
 </main>
 

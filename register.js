@@ -7,3 +7,7 @@ function showPassword() {
         password.type = "password";
     }
 }
+
+function registerSuccess() {
+    alert("Registration successful! Welcome to Brighter Future.");
+}
