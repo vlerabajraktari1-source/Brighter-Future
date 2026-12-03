@@ -10,4 +10,5 @@ function showPassword() {
 
 function registerSuccess() {
     alert("Registration successful! Welcome to Brighter Future.");
+    window.location.href = "index.html";
 }
