@@ -32,3 +32,35 @@
     flex-direction: column;
     gap: 10px;
 }
+
+.register-form label {
+    color: #123c29;
+    font-weight: bold;
+}
+
+.register-form input {
+    padding: 12px;
+    border: 1px solid #123c29;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.register-form input[type="submit"] {
+    background-color: #123c29;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+}
+@media (max-width: 768px) {
+    .register-form {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .register-intro h1 {
+        font-size: 28px;
+    }
+}
