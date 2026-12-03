@@ -61,3 +61,14 @@
 .contact-form input[type="submit"]:hover {
     background-color: #269A77;
 }
+
+@media (max-width: 768px) {
+    .contact-form {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .contact-intro h1 {
+        font-size: 28px;
+    }
+}
